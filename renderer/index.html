@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folder Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <button id="btn-open" class="btn-primary">Open Folder</button>
+      <nav id="breadcrumb" class="breadcrumb"></nav>
+    </header>
+
+    <main id="content" class="content">
+      <div class="empty-state">
+        <svg class="empty-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>
+        </svg>
+        <p class="empty-text">Click "Open Folder" to browse a directory</p>
+      </div>
+    </main>
+
+    <footer class="statusbar">
+      <span id="status-path" class="status-path">No folder selected</span>
+      <span id="status-count" class="status-count"></span>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
