@@ -10,8 +10,8 @@ function createWindow() {
     height: 400,
     x:200,
     y:200,
-    // minWidth: 600,
-    // minHeight: 400,
+    minWidth: 900,
+    minHeight: 400,
     webPreferences: {
       preload: path.join(__dirname, "preload.js"),
       contextIsolation: true,
